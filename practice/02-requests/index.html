@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>书目查询</title>
+<style>body{font:18px/1.7 system-ui;margin:4vh auto;max-width:40em;padding:0 1rem}input,select,button{font:inherit;margin:.25rem;max-width:90%}</style>
+<h1>书目查询</h1>
+<form id="form" action="/search">
+  <label>关键词 <input name="q"></label>
+  <label>格式 <select name="format"><option value="json">JSON</option><option value="xml">XML</option></select></label>
+  <button>查询</button>
+</form>
+<button id="race">模拟 W 较慢、Go 较快</button>
+<p role="status" id="msg"></p>
+<ol id="out"></ol>
+<script src="/app.js"></script>
+</html>

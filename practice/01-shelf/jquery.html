@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>书架 · jQuery 委托</title>
+<link rel="stylesheet" href="shelf.css">
+<main>
+  <h1>我的书架 · jQuery</h1>
+  <form id="tools" role="search">
+    <label for="q">按书名搜索</label>
+    <input id="q" name="q" type="search" maxlength="60">
+    <button type="reset">清空</button>
+  </form>
+  <p id="status" role="status"></p>
+  <ul id="books"></ul>
+</main>
+<script src="node_modules/jquery/dist/jquery.min.js"></script>
+<script src="shelf.js"></script>
+<script src="jquery-mode.js"></script>
+</html>

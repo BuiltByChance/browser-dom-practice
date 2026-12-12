@@ -1,0 +1,38 @@
+# 浏览器与交互页面实战笔记
+
+你在做一个图书馆的随身书架。先在浏览器里做好筛选与收藏，再让服务器返回数据，最后处理真实页面常见的三件事——请求迟到、跨源权限和突然断网。
+
+**准备**　桌面版现代浏览器、Python 3.10+。原生版可直接双击打开。只有 jQuery 对照实验需要先用 npm 下载依赖。各章的演示地址只监听本机，终端可用 Ctrl+C 停止。
+
+[下载源码与笔记 ZIP](https://github.com/BuiltByChance/browser-dom-practice/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[系列目录](https://github.com/BuiltByChance/web-protocols-review)
+
+## 做一套可搜索、收藏、离线重开的书目页
+
+各章以对应的章节文件夹为工作目录。先预测结果，再运行示例。完成章末的改写任务后，用下方综合练习检验自己能否脱离原代码。
+
+| 章节 | 完成时能验证什么 | 验证范围 |
+| --- | --- | --- |
+| [01　从空文件写出一页可操作的书架](practice/01-shelf/README.md) | 在 360 像素和桌面宽度筛选图书，重绘后仍保留收藏，键盘和鼠标操作得到相同结果。 | 实测 |
+| [02　让搜索页处理慢请求、空结果和历史记录](practice/02-requests/README.md) | 实现一个不整页刷新的查询页，能解释请求中的字节如何变成列表，并保证迟到的旧响应不会覆盖新结果。 | 实测 |
+| [03　同时排查页面策略、跨源读取和离线缓存](practice/03-offline/README.md) | 让书目页断网可读，同时在查不到实时余量时显示未知，能从控制台和服务日志区分 CSP 与 CORS。 | 实测 |
+
+## 独立验收
+
+把第一章的收藏功能移到第二章搜索页。要求在 JSON 与 XML 来回切换时能识别同一本书，刷新后保留收藏，服务失败时不能把收藏清空。
+
+1. 搜索 Web，用 JSON 收藏编号 01。切到 XML 后它仍应标为已选。
+2. 搜索 Go。可见列表只剩一本，全局收藏计数仍为一。再搜索 error，状态栏须报告 503。
+3. 刷新并回到搜索 Web。编号 01 仍被选中。手动移除该收藏并再次刷新，计数回到零。
+
+<details>
+<summary>核对实现路线</summary>
+
+读取 `JSON.parse(localStorage.getItem('shelf.ids') || '[]')` 后校验数组及其成员类型，出错时用空数组并显示提示。用 Set 保存字符串编号，不以书名或列表下标作主键。解析两种格式后走同一渲染函数，事件委托只绑定在稳定的列表上。每次收藏改变后写入 `localStorage.setItem('shelf.ids', JSON.stringify([...favorites]))`，捕获存储不可用的异常。网络失败只更新查询状态。不要把会话凭据写入这个集合。旧页面若打开在其他来源，浏览器不会跨来源共享本地存储。
+
+</details>
+
+可继续阅读 [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API)。
+
+## 怎样核对
+
+每章开头注明实际验证的环境和边界。章内可展开概念回顾和原始资料。示例使用练习数据，真实系统还需根据版本、权限、容量与部署环境核对。

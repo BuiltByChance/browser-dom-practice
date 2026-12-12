@@ -1,0 +1,13 @@
+* { box-sizing: border-box }
+body { margin:0; color:#153144; background:#f1f5f7; font:1rem/1.7 system-ui,sans-serif }
+main { max-width:56rem; margin:3rem auto; padding-inline:1rem }
+form,li { display:flex; gap:.75rem; align-items:center; flex-wrap:wrap }
+input { flex:1; min-width:6rem }
+input,button { font:inherit; padding:.5rem .8rem; border:1px solid #55798b; border-radius:.45rem; background:white }
+button { cursor:pointer }
+button[aria-pressed="true"] { color:white; background:#006257 }
+:focus-visible { outline:3px solid #a45609; outline-offset:3px }
+ul { list-style:none; padding:0; display:grid; gap:1rem;
+     grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr)) }
+li { border-radius:.7rem; padding:1rem; background:white; justify-content:space-between }
+li span { overflow-wrap:anywhere }
