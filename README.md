@@ -4,9 +4,9 @@
 
 **准备**　桌面版现代浏览器、Python 3.10+。原生版可直接双击打开。只有 jQuery 对照实验需要先用 npm 下载依赖。各章的演示地址只监听本机，终端可用 Ctrl+C 停止。
 
-[下载源码与笔记 ZIP](https://github.com/BuiltByChance/browser-dom-practice/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/browser-dom-practice/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
+[下载源码与笔记 ZIP](https://github.com/BuiltByChance/browser-dom-practice/archive/refs/heads/main.zip)　·　[首次运行指南](https://github.com/BuiltByChance/web-protocols-review/blob/main/GETTING_STARTED.md)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/browser-dom-practice/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
 
-**3 章 · 18 个条目 · 18 道分项练习与对应解法 · 1 项综合验收**
+**3 章 · 18 个条目 · 18 道分项练习与对应解法 · 1 道改错挑战 · 1 项综合验收**
 
 ## 第一次动手
 
@@ -15,6 +15,12 @@
 打开 index.html，搜索 web，收藏第二本并清空筛选。
 
 **通过条件**　四条书目重新出现，收藏仍属于同一本书。
+
+## 改错挑战
+
+**[筛选后，收藏怎么跑到了另一本书上](practice/challenge/README.md)**　让选择跟随书号，处理重排、空列表和再次点击，保证书名按纯文本显示。
+
+在 `practice/challenge` 中先运行检查，观察失败再改代码。初始版本故意保留问题。Chrome 离线运行。已验证初始实现触发失败，参考实现通过同一套 7 项检查。
 
 ## 做一套可搜索、收藏、离线重开的书目页
 

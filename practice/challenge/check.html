@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>改错实验 · 筛选后，收藏怎么跑到了另一本书上</title>
+<style>
+ *{box-sizing:border-box}body{font:16px/1.65 system-ui,sans-serif;max-width:750px;margin:auto;padding:clamp(1rem,6vw,3rem);color:#183330;background:#f5f6f0}
+ h1{font-size:clamp(1.45rem,4vw,2rem);line-height:1.4;margin:10px 0}b{color:#09634e}
+ .box{border:1px solid #d0dad2;border-radius:16px;padding:1.2rem;background:white;margin:1.3rem 0}
+ button{font:inherit;cursor:pointer;border-radius:8px;color:#164741;background:#ecf6ef;padding:.4em .7em;border:1px solid #63877c;margin:.2em}
+ button[aria-pressed=true]{background:#12554c;color:white}
+ svg{display:block;max-width:100%;width:100%}li{margin:.55rem 0}ol{padding-left:1.5rem}
+ [data-ok="true"]{color:#086345}[data-ok="false"]{color:#9c3116}output{display:block;font-weight:700;margin-top:1rem}#demo{display:flex;flex-wrap:wrap;align-items:center}
+</style>
+<main>
+<b>WEB　/　改错实验</b>
+<h1>筛选后，收藏怎么跑到了另一本书上</h1>
+<p>点击运行，可以重复验证。修改 work.js 后请刷新页面。</p>
+<button type="button" id="run">运行我的实现</button><button type="button" id="ref">运行参考实现</button>
+<section class="box"><div id="demo"></div><p id="desc"></p><div id="steps"></div></section>
+<output aria-live="polite" id="score"></output>
+<ol id="result"></ol>
+</main>
+<script src="./work.js"></script>
+<script src="./answer.js"></script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const demo = el('demo'), steps = el('steps');
+function run(reference) {
+  el('ref').setAttribute('aria-pressed', String(reference));
+  el('run').setAttribute('aria-pressed', String(!reference));
+  let passed = 0, total = 0;
+  el('result').replaceChildren();
+  steps.replaceChildren();
+  demo.replaceChildren();
+  const solution = reference ? window.answer : window.work;
+  function check(name, condition, reason) {
+    total++;
+    const row = document.createElement('li');
+    row.dataset.ok = String(Boolean(condition));
+    row.textContent = (condition ? '通过　' : '失败　') + name + (condition ? '' : '。' + reason);
+    if (condition) passed++;
+    el('result').append(row);
+  }
+  function command(text, fn) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = text; b.onclick = fn;
+    steps.append(b);
+  }
+  try {
+
+    const a={id:'01',title:'Web 实战'}, b={id:'17',title:'Web 实战'}, c={id:'1',title:'<b>书目</b>'};
+    const all=[a,b,c], picked=new Set();
+    const render=rows=>solution(demo,rows,picked);
+    const buttons=()=>[...demo.querySelectorAll('button')];
+    const chosen=()=>buttons().map(btn=>btn.getAttribute('aria-pressed')).join(',');
+    render(all);
+    check('同名书单独显示，书名是文本',buttons().length===3 && !demo.querySelector('b') && buttons()[2].textContent===c.title,'检查 textContent 和重绘数量');
+    buttons()[1].click();
+    check('收藏的是书号 17',picked.size===1 && picked.has('17'),'对照第二行的位置和书号');
+    render([b]);
+    check('缩小到一行后仍选中',chosen()==='true','检查本次渲染使用的键');
+    render([]);
+    check('没有匹配结果时状态仍在',buttons().length===0 && picked.has('17'),'区分状态与页面上的按钮');
+    render([b,c,a]);
+    check('排序后只有第一行已选',chosen()==='true,false,false','不要依赖原位置或标题');
+    buttons()[0].click();
+    check('再点一次取消',picked.size===0 && chosen()==='false,false,false','检查删除的是哪个键');
+    picked.clear();picked.add('01');render([a,c]);
+    check('01 和 1 分开',chosen()==='true,false','检查是否把书号转换成了数字');
+    picked.clear();render(all);
+    el('desc').textContent='选中第二本同名书，切到只看第二本，观察按钮颜色。';
+    command('显示全部',()=>render(all));
+    command('只看第二本',()=>render([b]));
+    command('换个顺序',()=>render([b,c,a]));
+
+  } catch (err) {
+    check('运行中断', false, err.message);
+  }
+  el('score').textContent = (reference ? '参考实现' : '我的实现') + '　' + passed + ' / ' + total + ' 项通过';
+  el('score').dataset.pass = String(total > 0 && total === passed);
+}
+el('run').onclick = () => run(false);
+el('ref').onclick = () => run(true);
+run(false);
+</script>
+</html>
