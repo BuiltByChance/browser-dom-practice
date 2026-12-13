@@ -2,7 +2,7 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/02-requests/README.md)　·　[独立练习](../practice/02-requests/README.md#try-w0101)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[从本机地址到 HTTP 请求与 JSON 响应](basics/network.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[从本机地址到 HTTP 请求与 JSON 响应](basics/network.md)
 
 在手机上打开图书馆 App，你和同学都看到《小城》还剩一本。两个人几乎同时点「借阅」。如果各自在手机上把 1 改成 0，再各自弹出「借阅成功」，一本书就许给了两个人。
 

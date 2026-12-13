@@ -1,8 +1,16 @@
 # 浏览器与交互页面 · 从头学
 
-[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)
+[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[查语法](basics/symbols.md)　·　[逐步看](walk.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)
 
 只用浏览器先做一张借书页。点按钮让数量从 0 变成 1，再追踪屏幕、变量和服务器里的值为什么会不同。
+
+## 先完成一件小事　做一个能计数的按钮
+
+[保存、修改和重新打开第一个网页](basics/files.md) → [赋值、字符串、真假、条件与逐行跟踪](basics/thinking.md) → [函数、参数、返回值、箭头与回调](basics/functions.md) → [标签、样式、DOM 和点击事件](basics/page.md) → [DOM](dom.md)
+
+先做出按钮，再让按钮每点一次就改变数字。刷新以后，能解释为什么数字会回去。
+
+## 逐篇学习
 
 第一次读代码，先按 [基础课目录](basics/README.md) 选择要补的写法。每篇开头给出本篇会用到的基础。遇到长程序先跟一组明确输入，看执行到哪一行时结果发生变化。
 
@@ -29,4 +37,4 @@
 
 ---
 
-[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)
+[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[查语法](basics/symbols.md)　·　[逐步看](walk.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)

@@ -2,7 +2,7 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/01-shelf/README.md)　·　[独立练习](../practice/01-shelf/README.md#try-w0103)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[保存、修改和重新打开第一个网页](basics/files.md)　·　[标签、样式、DOM 和点击事件](basics/page.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[保存、修改和重新打开第一个网页](basics/files.md)　·　[标签、样式、DOM 和点击事件](basics/page.md)
 
 把下面这段内容放到一个叫 `first.html` 的纯文本文件里，注意文件后缀是 .html。保存后双击打开。
 

@@ -2,7 +2,7 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/01-shelf/README.md)　·　[独立练习](../practice/01-shelf/README.md#try-w0105)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[赋值、字符串、真假、条件与逐行跟踪](basics/thinking.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[赋值、字符串、真假、条件与逐行跟踪](basics/thinking.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)
 
 目标很小。有三本书，用户输入 `web`，页面应该显示标题里含有 Web 的两本，大小写不影响结果。先暂时放下网页。如果连「三本进去，两本出来」都说不清，按钮和输入框只会让问题更难找。
 

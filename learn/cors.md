@@ -2,7 +2,7 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/03-offline/README.md)　·　[独立练习](../practice/03-offline/README.md#try-f0710)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[从本机地址到 HTTP 请求与 JSON 响应](basics/network.md)　·　[Promise、then、await 和错误处理](basics/async.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[从本机地址到 HTTP 请求与 JSON 响应](basics/network.md)　·　[Promise、then、await 和错误处理](basics/async.md)
 
 **需要时回看**　[前端安全](browser-security.md)　·　[Ajax](ajax.md)
 
