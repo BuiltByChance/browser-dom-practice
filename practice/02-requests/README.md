@@ -1,6 +1,6 @@
 # 02　让搜索页处理慢请求、空结果和历史记录
 
-[← 上一章](../01-shelf/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-offline/README.md)
+[← 上一章](../01-shelf/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-offline/README.md)
 
 **验收目标**　实现一个不整页刷新的查询页，能解释请求中的字节如何变成列表，并保证迟到的旧响应不会覆盖新结果。
 
@@ -20,6 +20,8 @@
 ## 从一条请求区分 C/S 和 B/S
 
 <a id="learn-w0101"></a><a id="learn-w0102"></a><a id="learn-w0201"></a>
+
+**先读懂这一步**　[C/S 架构](../../learn/client-server.md)　·　[B/S 架构](../../learn/browser-server.md)　·　[前后端分离](../../learn/front-back.md)
 
 <details>
 <summary>先修回顾与原始资料 · C/S 架构 / B/S 架构 / 前后端分离</summary>
@@ -106,6 +108,8 @@ if __name__ == '__main__':
 
 <a id="learn-w0206"></a><a id="learn-w0207"></a>
 
+**先读懂这一步**　[JSON](../../learn/json.md)　·　[XML](../../learn/xml.md)
+
 <details>
 <summary>先修回顾与原始资料 · JSON / XML</summary>
 
@@ -134,6 +138,8 @@ JSON 用对象和数组表达关系，编号按字符串保存才能保留前导
 ## 同步语句、异步等待与 Ajax
 
 <a id="learn-w0203"></a><a id="learn-w0204"></a><a id="learn-w0205"></a>
+
+**先读懂这一步**　[同步](../../learn/synchronous.md)　·　[异步](../../learn/asynchronous.md)　·　[Ajax](../../learn/ajax.md)
 
 <details>
 <summary>先修回顾与原始资料 · 同步 / 异步 / Ajax</summary>
@@ -258,6 +264,8 @@ Ajax 这里用 Fetch 完成。表单数据交给 URLSearchParams 编码，避免
 ## 让 SPA 能前进、后退、刷新
 
 <a id="learn-w0202"></a>
+
+**先读懂这一步**　[SPA](../../learn/spa.md)
 
 <details>
 <summary>先修回顾与原始资料 · SPA</summary>
@@ -435,4 +443,4 @@ Ajax 这里用 Fetch 完成。表单数据交给 URLSearchParams 编码，避免
 
 ---
 
-[← 上一章](../01-shelf/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-offline/README.md)
+[← 上一章](../01-shelf/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-offline/README.md)

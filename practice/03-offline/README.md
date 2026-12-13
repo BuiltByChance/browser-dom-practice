@@ -1,6 +1,6 @@
 # 03　同时排查页面策略、跨源读取和离线缓存
 
-[← 上一章](../02-requests/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)
+[← 上一章](../02-requests/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)
 
 **验收目标**　让书目页断网可读，同时在查不到实时余量时显示未知，能从控制台和服务日志区分 CSP 与 CORS。
 
@@ -22,6 +22,8 @@
 ## 一次只改变一个条件
 
 <a id="learn-f0708"></a><a id="learn-f0709"></a><a id="learn-f0710"></a>
+
+**先读懂这一步**　[前端安全](../../learn/browser-security.md)　·　[CSP](../../learn/csp.md)　·　[CORS](../../learn/cors.md)
 
 <details>
 <summary>先修回顾与原始资料 · 前端安全 / CSP / CORS</summary>
@@ -118,6 +120,8 @@ if __name__=='__main__':
 ## 给页面配置可安装的外观
 
 <a id="learn-f0912"></a>
+
+**先读懂这一步**　[渐进式 Web 应用](../../learn/pwa.md)
 
 <details>
 <summary>先修回顾与原始资料 · 渐进式 Web 应用</summary>
@@ -305,4 +309,4 @@ self.addEventListener('fetch', event => {
 
 ---
 
-[← 上一章](../02-requests/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)
+[← 上一章](../02-requests/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)

@@ -1,5 +1,9 @@
 # 浏览器与交互页面实战笔记
 
+只用浏览器先做一张借书页。点按钮让数量从 0 变成 1，再追踪屏幕、变量和服务器里的值为什么会不同。
+
+**第一次学**　[从保存文件、运行命令开始](learn/basics/README.md)　·　[第 1 篇　C/S 架构里，点一下“借书”，究竟谁改了库存](learn/client-server.md)　·　[全部 18 篇讲解](learn/README.md)
+
 你在做一个图书馆的随身书架。先在浏览器里做好筛选与收藏，再让服务器返回数据，最后处理真实页面常见的三件事——请求迟到、跨源权限和突然断网。
 
 **准备**　桌面版现代浏览器、Python 3.10+。原生版可直接双击打开。只有 jQuery 对照实验需要先用 npm 下载依赖。各章的演示地址只监听本机，终端可用 Ctrl+C 停止。
@@ -7,6 +11,22 @@
 [下载源码与笔记 ZIP](https://github.com/BuiltByChance/browser-dom-practice/archive/refs/heads/main.zip)　·　[首次运行指南](https://github.com/BuiltByChance/web-protocols-review/blob/main/GETTING_STARTED.md)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/browser-dom-practice/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
 
 **3 章 · 18 个条目 · 18 道分项练习与对应解法 · 1 道改错挑战 · 1 项综合验收**
+
+## 按技术从头看
+
+先看讲解中的例子，合上答案自己改一个条件，再到配套实作对照源码。
+
+**01　从空文件写出一页可操作的书架**
+
+[HTML](learn/html.md)　·　[CSS](learn/css.md)　·　[JavaScript](learn/javascript.md)　·　[DOM](learn/dom.md)　·　[jQuery](learn/jquery.md)
+
+**02　让搜索页处理慢请求、空结果和历史记录**
+
+[C/S 架构](learn/client-server.md)　·　[B/S 架构](learn/browser-server.md)　·　[JSON](learn/json.md)　·　[XML](learn/xml.md)　·　[前后端分离](learn/front-back.md)　·　[同步](learn/synchronous.md)　·　[异步](learn/asynchronous.md)　·　[Ajax](learn/ajax.md)　·　[SPA](learn/spa.md)
+
+**03　同时排查页面策略、跨源读取和离线缓存**
+
+[前端安全](learn/browser-security.md)　·　[CSP](learn/csp.md)　·　[CORS](learn/cors.md)　·　[渐进式 Web 应用](learn/pwa.md)
 
 ## 第一次动手
 

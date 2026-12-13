@@ -1,6 +1,6 @@
 # 01　从空文件写出一页可操作的书架
 
-[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-requests/README.md)
+[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-requests/README.md)
 
 **验收目标**　在 360 像素和桌面宽度筛选图书，重绘后仍保留收藏，键盘和鼠标操作得到相同结果。
 
@@ -23,6 +23,8 @@
 ## 1　HTML 先确定行为
 
 <a id="learn-w0103"></a>
+
+**先读懂这一步**　[HTML](../../learn/html.md)
 
 <details>
 <summary>先修回顾与原始资料 · HTML</summary>
@@ -67,6 +69,8 @@
 
 <a id="learn-w0104"></a>
 
+**先读懂这一步**　[CSS](../../learn/css.md)
+
 <details>
 <summary>先修回顾与原始资料 · CSS</summary>
 
@@ -103,6 +107,8 @@ li span { overflow-wrap:anywhere }
 ## 3　JavaScript 保存事实，DOM 显示结果
 
 <a id="learn-w0105"></a><a id="learn-w0106"></a>
+
+**先读懂这一步**　[JavaScript](../../learn/javascript.md)　·　[DOM](../../learn/dom.md)
 
 <details>
 <summary>先修回顾与原始资料 · JavaScript / DOM</summary>
@@ -191,6 +197,8 @@ render();
 ## 4　给已有项目换成 jQuery 事件委托
 
 <a id="learn-w0107"></a>
+
+**先读懂这一步**　[jQuery](../../learn/jquery.md)
 
 <details>
 <summary>先修回顾与原始资料 · jQuery</summary>
@@ -313,4 +321,4 @@ bindFavorites();
 
 ---
 
-[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-requests/README.md)
+[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-requests/README.md)
