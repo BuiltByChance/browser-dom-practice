@@ -4,7 +4,17 @@
 
 **准备**　桌面版现代浏览器、Python 3.10+。原生版可直接双击打开。只有 jQuery 对照实验需要先用 npm 下载依赖。各章的演示地址只监听本机，终端可用 Ctrl+C 停止。
 
-[下载源码与笔记 ZIP](https://github.com/BuiltByChance/browser-dom-practice/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[系列目录](https://github.com/BuiltByChance/web-protocols-review)
+[下载源码与笔记 ZIP](https://github.com/BuiltByChance/browser-dom-practice/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/browser-dom-practice/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
+
+**3 章 · 18 个条目 · 18 道分项练习与对应解法 · 1 项综合验收**
+
+## 第一次动手
+
+从仓库下载 ZIP 并解压。准备 现代浏览器，进入 [practice/01-shelf](practice/01-shelf/README.md)。
+
+打开 index.html，搜索 web，收藏第二本并清空筛选。
+
+**通过条件**　四条书目重新出现，收藏仍属于同一本书。
 
 ## 做一套可搜索、收藏、离线重开的书目页
 
@@ -36,3 +46,11 @@
 ## 怎样核对
 
 每章开头注明实际验证的环境和边界。章内可展开概念回顾和原始资料。示例使用练习数据，真实系统还需根据版本、权限、容量与部署环境核对。
+
+**离线复习**　解压后打开 `workshop.html`，可按关键词找讲解、复制代码、做题并在本机记录进度。首次装依赖和查阅外部资料可能需要网络。
+
+## 接着练
+
+[02　HTTP、REST 与身份验证](https://github.com/BuiltByChance/web-protocols-review)　·　[04　前端构建与质量保障](https://github.com/BuiltByChance/frontend-engineering-review)
+
+[跨专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)　·　[双窗口综合项目](https://github.com/BuiltByChance/web-protocols-review/blob/main/practice/project/README.md)

@@ -6,6 +6,17 @@
 
 **实测**　Chrome 双端口回环服务，验证允许读取、两种受限结果和断网刷新。安装入口随平台而异
 
+<details>
+<summary>本章文件 · 5 份</summary>
+
+- [app.js](app.js)
+- [app.webmanifest](app.webmanifest)
+- [index.html](index.html)
+- [server.py](server.py)
+- [sw.js](sw.js)
+
+</details>
+
 运行 `python server.py`。只打开 `http://127.0.0.1:8313/`，不要用双击文件的方式。本例把页面放在 8313，把库存 API 放在 8314。两个端口代表两个不同的源。完成后在开发者工具 Application → Storage 清除此演示来源的数据，关闭页面并按 Ctrl+C 停止进程。
 
 ## 一次只改变一个条件
@@ -17,15 +28,15 @@
 
 **前端安全（Browser Security）**　浏览器用源隔离不同站点的脚本和数据。常见 HTTP 地址的源由协议、主机名和端口共同决定，路径不影响同源判断。
 
-[MDN](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy)
+[MDN](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy)　·　[独立练习](#try-f0708)
 
 **CSP（Content Security Policy，内容安全策略）**　CSP 由网站向浏览器声明页面允许使用的资源与执行方式。不同指令可以分别约束脚本、图片和由脚本发起的连接。
 
-[MDN · 1](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP)　·　[MDN · 2](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/connect-src)
+[MDN · 1](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP)　·　[MDN · 2](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/connect-src)　·　[独立练习](#try-f0709)
 
 **CORS（Cross-Origin Resource Sharing，跨源资源共享）**　CORS 让服务器通过响应头告知浏览器哪些源能读取响应。某些跨源请求会先发送 `OPTIONS` 预检，确认方法和请求头是否获准。
 
-[MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS)
+[MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS)　·　[独立练习](#try-f0710)
 
 </details>
 
@@ -37,9 +48,9 @@
 | 缺少跨源许可 | GET /no-header 200 | JS 读取失败，控制台有 CORS 信息 | 浏览器已经发出这次简单 GET，但不把结果交给脚本 |
 | 页面策略限制 | 不应新增目标请求 | JS 读取失败，控制台有 connect-src 信息 | localhost 和 127.0.0.1 主机名不同，前者不在页面声明的连接范围内 |
 
-取页面响应中的 `Content-Security-Policy`。`default-src 'self'` 给多种资源指令设置同源回退，脚本改为外部文件；`connect-src` 单独允许库存地址；`object-src 'none'` 禁止插件对象。`frame-ancestors` 管理谁能嵌入当前文档，不能指望 default-src 替代它。真正上线前可用 Report-Only 观察依赖，收集必要来源，避免直接扩大到任意源。
+取页面响应中的 `Content-Security-Policy`。`default-src 'self'` 给多种资源指令设置同源回退，脚本改为外部文件。`connect-src` 单独允许库存地址。`object-src 'none'` 禁止插件对象。`frame-ancestors` 管理谁能嵌入当前文档，不能指望 default-src 替代它。真正上线前可用 Report-Only 观察依赖，收集必要来源，避免直接扩大到任意源。
 
-取 API 的响应。只有请求的 Origin 与允许的前端完全相符，API 才返回对应的 `Access-Control-Allow-Origin`。根据来源动态改变响应时用 `Vary: Origin` 提醒共享缓存区分。带非简单请求头或方法时可能先出现 OPTIONS 预检，检查响应中的允许来源、方法和请求头。携带凭据的跨源读取需要精确来源与相应的凭据许可。不要在客户端尝试设置服务器的允许响应头；`no-cors` 得到的不透明响应也无法提供 JSON。
+取 API 的响应。只有请求的 Origin 与允许的前端完全相符，API 才返回对应的 `Access-Control-Allow-Origin`。根据来源动态改变响应时用 `Vary: Origin` 提醒共享缓存区分。带非简单请求头或方法时可能先出现 OPTIONS 预检，检查响应中的允许来源、方法和请求头。携带凭据的跨源读取需要精确来源与相应的凭据许可。不要在客户端尝试设置服务器的允许响应头。`no-cors` 得到的不透明响应也无法提供 JSON。
 
 **[server.py](server.py)**
 
@@ -113,7 +124,7 @@ if __name__=='__main__':
 
 **渐进式 Web 应用（PWA，Progressive Web Apps）**　PWA 在网页基础上逐步加入应用能力。Web 应用清单描述名称、图标和启动方式，Service Worker 可管理请求并配合缓存支持离线体验。
 
-[MDN · 1](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps)　·　[MDN · 2](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Offline_and_background_operation)
+[MDN · 1](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps)　·　[MDN · 2](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Offline_and_background_operation)　·　[独立练习](#try-f0912)
 
 </details>
 
@@ -227,6 +238,70 @@ self.addEventListener('fetch', event => {
 </details>
 
 参阅 [Service Worker 生命周期与缓存](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers)、[PWA 安装条件](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable)、[CSP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP) 和 [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS)。
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0708"></a>
+
+### 前端安全（Browser Security）
+
+对书名展示、跨源读取和借阅权限分别写一条应该在哪一层执行的检查。
+
+<details>
+<summary>核对做法与结果</summary>
+
+不可信标题用文本节点渲染。浏览器按页面策略与资源端跨源响应头决定访问边界。服务端对每次借阅验证身份和资源权限，即使请求不来自这个页面也要执行。
+
+[回看讲解](#learn-f0708)
+
+</details>
+
+<a id="try-f0709"></a>
+
+### CSP（Content Security Policy，内容安全策略）
+
+在练习服务只调整 connect-src，不改 API。比较允许和未允许 8314 端口时的浏览器提示。
+
+<details>
+<summary>核对做法与结果</summary>
+
+重载新策略后再请求。未被允许时控制台出现策略违规，服务端不应收到这次被拦的连接。允许后若仍读不到数据，再检查响应头和浏览器跨源限制。
+
+[回看讲解](#learn-f0709)
+
+</details>
+
+<a id="try-f0710"></a>
+
+### CORS（Cross-Origin Resource Sharing，跨源资源共享）
+
+从 8313 页面分别读取 8314 的 /ok 与 /no-header。两次都返回 200 时脚本能读哪一个？
+
+<details>
+<summary>核对做法与结果</summary>
+
+核对 Origin 和 Access-Control-Allow-Origin。简单 GET 可到达服务，只有匹配授权的 /ok 响应能交给脚本。若返回值随来源而变，检查 Vary 是否包含 Origin。
+
+[回看讲解](#learn-f0710)
+
+</details>
+
+<a id="try-f0912"></a>
+
+### 渐进式 Web 应用（PWA，Progressive Web Apps）
+
+等页面被 Service Worker 控制后断网，重开已缓存的书目页。再联网修改缓存版本并观察更新。
+
+<details>
+<summary>核对做法与结果</summary>
+
+静态页面仍能显示，实时库存应标为未知。确认新 worker 激活后再检查旧缓存清理。首次从未访问的设备没有安装和缓存，不能承诺离线可用。
+
+[回看讲解](#learn-f0912)
+
+</details>
 
 ---
 
