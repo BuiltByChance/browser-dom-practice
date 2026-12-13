@@ -4,6 +4,8 @@
 
 **第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[赋值、字符串、真假、条件与逐行跟踪](basics/thinking.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)
 
+[对应的网页动手题与原始文件](first/README.md#trial-w0105)
+
 目标很小。有三本书，用户输入 `web`，页面应该显示标题里含有 Web 的两本，大小写不影响结果。先暂时放下网页。如果连「三本进去，两本出来」都说不清，按钮和输入框只会让问题更难找。
 
 JavaScript 是让计算机按规则处理数据、响应事件的编程语言。可以在浏览器里运行，也能在 Node.js 等环境中运行。下面先用浏览器开发者工具的 Console 做实验。逐段执行，后面的代码会使用前面的名字。重做整篇时刷新空白练习页，避免重复声明同名变量。
@@ -159,6 +161,25 @@ console.log(withinBudget(books, 'Go', 20));
 </details>
 
 深入阅读 [语法与类型](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types)、[函数](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions) 和 [filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)。
+
+## 换个情况，自己判断
+
+浏览器从文本框读到 "2"。执行 const n = input.value + 1，再判断 n === 3，结果是什么？
+
+- **A**　n 是数字 3，比较为真
+- **B**　n 是文字 "3"，比较为假
+- **C**　n 是文字 "21"，比较为假
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 左边是字符串，这里的加号做拼接。严格比较也不会把字符串改成数字。
+
+**如果你选了 A**　只有先显式转成合适的数字，再做这道加法，才是你想算的数量。
+
+**如果你选了 B**　加号在这里直接把 1 拼到 2 后面，没先做算术。
+
+</details>
 
 ---
 

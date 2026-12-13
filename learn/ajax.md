@@ -95,6 +95,25 @@ previewBooks('Go');
 
 </details>
 
+## 换个情况，自己判断
+
+fetch 已经返回响应对象。服务器答复 404，正文恰好也是合法 JSON。哪一步能说明这次 HTTP 读取没有成功？
+
+- **A**　只看 await 有没有抛异常
+- **B**　查看 response.ok 或 status
+- **C**　只看 response.json() 能不能读完
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 拿到 HTTP 响应与 HTTP 状态成功是两件事。404 对应 ok 为假。
+
+**如果你选了 A**　普通 404 可以正常得到响应对象，单靠 catch 会漏掉这类结果。
+
+**如果你选了 C**　错误说明也可以是结构完全合法的 JSON。
+
+</details>
+
 ---
 
 **继续动手**　[让搜索页处理慢请求、空结果和历史记录](../practice/02-requests/README.md)　·　[独立完成一道变式](../practice/02-requests/README.md#try-w0205)

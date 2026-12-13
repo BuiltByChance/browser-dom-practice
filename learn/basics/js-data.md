@@ -1,6 +1,6 @@
 # 从一个值到一组书，读懂对象、数组、循环与解构
 
-[← 上一篇](functions.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](page.md)
+[← 上一篇](functions.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](page.md)　·　[动手改一处](../first/README.md#trial-js-data)
 
 [先猜结果，再一步步核对](../walk.md#walk-data)
 
@@ -102,4 +102,4 @@ console.log(books[0].read, changed[0].read, changed[1] === books[1]);
 
 ---
 
-[先猜结果，再一步步核对](../walk.md#walk-data)　·　[← 上一篇](functions.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](page.md)
+[先猜结果，再一步步核对](../walk.md#walk-data)　·　[← 上一篇](functions.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](page.md)　·　[动手改一处](../first/README.md#trial-js-data)

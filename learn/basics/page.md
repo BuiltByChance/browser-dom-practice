@@ -1,6 +1,6 @@
 # HTML、CSS、JavaScript 在同一页里分别写在哪里
 
-[← 上一篇](js-data.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](modules.md)
+[← 上一篇](js-data.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](modules.md)　·　[动手改一处](../first/README.md#trial-page)
 
 [先猜结果，再一步步核对](../walk.md#walk-click)
 
@@ -77,4 +77,4 @@ String 把数字转成文字。点号左边是要操作的对象，右边是它�
 
 ---
 
-[先猜结果，再一步步核对](../walk.md#walk-click)　·　[← 上一篇](js-data.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](modules.md)
+[先猜结果，再一步步核对](../walk.md#walk-click)　·　[← 上一篇](js-data.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](modules.md)　·　[动手改一处](../first/README.md#trial-page)

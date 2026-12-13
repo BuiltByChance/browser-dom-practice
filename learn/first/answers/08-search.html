@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<label>书名 <input id="query"></label>
+<pre id="out"></pre>
+<script>
+const books = [
+  {title: 'Web 入门'},
+  {title: 'Go 笔记'},
+  {title: '浏览器与 WEB'}
+];
+const input = document.querySelector('#query');
+const output = document.querySelector('#out');
+let rows = books;
+function show() {
+  const q = input.value.trim().toLowerCase();
+  rows = books.filter(b => b.title.toLowerCase().includes(q));
+  output.textContent =
+    rows.map(b => b.title).join('\n') || '没有找到';
+}
+input.addEventListener('input', show);
+show();
+</script>

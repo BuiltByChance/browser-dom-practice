@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8">
+<p>已借 <span id="count">0</span> 本</p>
+<button id="borrow">借一本</button>
+<script>
+const label = document.querySelector('#count');
+const button = document.querySelector('#borrow');
+let n = 0;
+button.addEventListener('click', () => {
+  n = n + 1;
+  label.textContent = String(n);
+  button.disabled = n >= 2;
+});
+</script>

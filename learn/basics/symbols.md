@@ -2,7 +2,7 @@
 
 [基础课](README.md)　·　[回到专题](../README.md)　·　[专题首页](../../README.md)
 
-按语言整理了 230 个常见写法。比如同一个等号，在 JavaScript 的 `count = 2` 中给变量一个值，在 SQL 的 `WHERE count = 2` 中判断两边是否相等。先认出代码框属于哪种语言，再查符号。表格中的短句用来说明写法，有些需要放回函数、网页或终端中才可运行。
+按语言整理了 231 个常见写法。比如同一个等号，在 JavaScript 的 `count = 2` 中给变量一个值，在 SQL 的 `WHERE count = 2` 中判断两边是否相等。先认出代码框属于哪种语言，再查符号。表格中的短句用来说明写法，有些需要放回函数、网页或终端中才可运行。
 
 [第一天会遇到的术语](#syntax-core)　·　[HTML 与 CSS](#syntax-web)　·　[JavaScript](#syntax-js)　·　[浏览器里的对象和动作](#syntax-browser)　·　[JSON 数据](#syntax-json)　·　[终端、Bash 与 PowerShell](#syntax-shell)　·　[URL 与 HTTP 报文](#syntax-net)　·　[Python](#syntax-py)
 
@@ -246,6 +246,7 @@
 | `字段名: 值` | HTTP 的头字段 | `Content-Type: application/json` | 说明这次携带的内容应按 JSON 解释。Accept 则用来表达希望收到的媒体类型。 |
 | `空行` | 在 HTTP/1.1 中标明头字段结束 | `Content-Length: 2` | 头字段之后还有一个空行，才可能开始正文。这里长度按字节计，两个英文字符和两个汉字通常不同。 |
 | `2xx / 4xx / 5xx` | 状态码的首位表示类别 | `HTTP/1.1 404 Not Found` | 2 开头表示成功，4 开头表示客户端错误类，5 开头表示服务端错误类。失败原因还要结合路径和响应正文查。 |
+| `ETag 与 If-None-Match` | 用服务给出的标签核对表示的版本 | `If-None-Match: "v1"` | 例如再读同一资源时带上原标签，若仍匹配，服务可能回 304 让客户端复用本地正文。更新时的 If-Match 则要求当前标签匹配指定条件。 |
 
 <a id="syntax-py"></a>
 

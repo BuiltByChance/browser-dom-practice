@@ -61,6 +61,25 @@ JSON 只决定数据怎样传输和解析。读出 title 以后得到的仍是�
 
 [文本节点的赋值行为](https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent)　·　[MDN 对 XSS 与安全输出的说明](https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS)
 
+## 换个情况，自己判断
+
+一条由读者录入的书名刚好含有 &lt;b&gt; 两个尖括号包围的字母。要求封面上的字符原样出现，应用应该怎样设置普通段落？
+
+- **A**　把书名交给 innerHTML 直接解释
+- **B**　直接删掉书名里的所有尖括号
+- **C**　把书名赋给 textContent
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 书名按纯文字成为节点内容，显示出来的仍有尖括号。
+
+**如果你选了 A**　这会把输入当成标记解析，可能造出额外元素，显示结果和用户写下的字不同。
+
+**如果你选了 B**　删掉字符破坏了书名。应选择正确的输出方式来保留原数据。
+
+</details>
+
 ---
 
 **继续动手**　[同时排查页面策略、跨源读取和离线缓存](../practice/03-offline/README.md)　·　[独立完成一道变式](../practice/03-offline/README.md#try-f0708)

@@ -74,6 +74,25 @@ self.addEventListener('install', event => {
 
 [Service Worker 的安装、激活与请求处理](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers)
 
+## 换个情况，自己判断
+
+书架应用已成功安装到桌面。断网后首页能开，点一本以前从未下载详情的书失败。什么最能解释？
+
+- **A**　缓存了首页，没存那本书的详情
+- **B**　安装操作已保存数据库，故只能是浏览器故障
+- **C**　安装用的图标尺寸不够，详情无法渲染
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 安装入口、程序外壳和业务数据是不同内容。检查服务工作线程实际能找到哪份响应。
+
+**如果你选了 B**　安装能力本身没有规定要复制所有服务端记录。
+
+**如果你选了 C**　图标影响启动入口的外观，无法提供离线缺少的正文。
+
+</details>
+
 ---
 
 **继续动手**　[同时排查页面策略、跨源读取和离线缓存](../practice/03-offline/README.md)　·　[独立完成一道变式](../practice/03-offline/README.md#try-f0912)

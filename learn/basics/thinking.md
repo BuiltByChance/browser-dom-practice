@@ -1,6 +1,6 @@
 # 读代码的第一步，先记下这一行执行后谁变成了什么
 
-[← 上一篇](terminal.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](functions.md)
+[← 上一篇](terminal.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](functions.md)　·　[动手改一处](../first/README.md#trial-thinking)
 
 [先猜结果，再一步步核对](../walk.md#walk-price)
 
@@ -92,4 +92,4 @@ console.log(Number('2') + 3);
 
 ---
 
-[先猜结果，再一步步核对](../walk.md#walk-price)　·　[← 上一篇](terminal.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](functions.md)
+[先猜结果，再一步步核对](../walk.md#walk-price)　·　[← 上一篇](terminal.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](functions.md)　·　[动手改一处](../first/README.md#trial-thinking)

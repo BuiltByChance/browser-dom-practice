@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<script>
+const books = [
+  { title: '小城', price: 30, read: false },
+  { title: '远山', price: 20, read: true }
+];
+const wanted = [];
+let sum = 0;
+for (const item of books) {
+  if (item.read) {
+    wanted.push(item.title);
+    sum = sum + item.price;
+  }
+}
+console.log(wanted, sum);
+</script>

@@ -6,6 +6,8 @@
 
 [先猜结果，再一步步核对](walk.md#walk-dom)
 
+[对应的网页动手题与原始文件](first/README.md#trial-w0106)
+
 **需要时回看**　[HTML](html.md)　·　[JavaScript](javascript.md)
 
 保存一份只有标题和数字的网页。想把网页中的 1 改成 2，你可以用编辑器改文件，也可以在网页打开后让一段程序修改数字。这两种动作改的是不同的东西。
@@ -116,6 +118,25 @@ children 只取子元素，childNodes 也包括文字等其他节点。`number` 
 </details>
 
 [事件冒泡与委托](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling)　·　[替换子节点](https://developer.mozilla.org/en-US/docs/Web/API/Element/replaceChildren)
+
+## 换个情况，自己判断
+
+脚本先拿到段落节点 old，随后父级用一个新段落替换它。再给 old.textContent 赋值，为什么新段落不变？
+
+- **A**　变量名 old 导致浏览器拒绝修改
+- **B**　textContent 只能读不能写
+- **C**　old 仍指向已被替换掉的节点
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 两个段落即使有相同 id，仍可以是两个对象。重新查询就能拿到现在页面里的节点。
+
+**如果你选了 A**　变量叫什么由作者决定。关键在它现在指向哪一个对象。
+
+**如果你选了 B**　它也能改节点文字。这一次改到了已经离开文档的旧对象。
+
+</details>
 
 ---
 

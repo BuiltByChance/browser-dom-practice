@@ -4,6 +4,8 @@
 
 **第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[保存、修改和重新打开第一个网页](basics/files.md)　·　[标签、样式、DOM 和点击事件](basics/page.md)
 
+[对应的网页动手题与原始文件](first/README.md#trial-w0103)
+
 把下面这段内容放到一个叫 `first.html` 的纯文本文件里，注意文件后缀是 .html。保存后双击打开。
 
 ```html
@@ -121,6 +123,25 @@ main
 </details>
 
 继续查 [文档语法](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax)、[表单元素](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/form) 和 [复选框](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/checkbox)。
+
+## 换个情况，自己判断
+
+输入框写了 id="book"，标签能跟它一起工作。用户填入 Web 并提交普通表单，网址里却没有这个字段。只缺哪项？
+
+- **A**　给输入框加上 name="q"
+- **B**　再写一个 placeholder="q"
+- **C**　把标签的 for 改成 q
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 参与提交的字段需要名称。浏览器可以把值带成 q=Web，id 仍可用于关联标签。
+
+**如果你选了 B**　占位提示只帮助用户理解要填什么，不能代替字段名。
+
+**如果你选了 C**　for 用来找到 id 相同的控件，既不会设定提交名，还可能破坏原来的关联。
+
+</details>
 
 ---
 

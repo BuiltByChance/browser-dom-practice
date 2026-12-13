@@ -70,6 +70,25 @@ firstChild 是第一个文字节点，只含「读懂 」这部分。textContent
 
 [DOMParser 的 XML 模式](https://developer.mozilla.org/en-US/docs/Web/API/DOMParser/parseFromString)
 
+## 换个情况，自己判断
+
+书名是 A &amp; B。要把它写成普通 XML 元素内的文本，哪种写法能让解析后的标题仍含原来的符号？
+
+- **A**　A &amp; B
+- **B**　A %26 B
+- **C**　A &amp;amp; B
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 实体引用由 &amp; 开始、分号结束。解析后对应一个普通的与号字符。
+
+**如果你选了 A**　裸的与号会被当作引用的开头，这段普通文本无法按预期解析。
+
+**如果你选了 B**　百分号编码用于另一类上下文，XML 文本解析不会自动把它换回与号。
+
+</details>
+
 ---
 
 **继续动手**　[让搜索页处理慢请求、空结果和历史记录](../practice/02-requests/README.md)　·　[独立完成一道变式](../practice/02-requests/README.md#try-w0207)

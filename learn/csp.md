@@ -47,6 +47,25 @@ Content-Security-Policy: default-src 'self'; connect-src 'self' http://127.0.0.1
 
 </details>
 
+## 换个情况，自己判断
+
+团队在浏览器控制台看到 CSP 报告，脚本却仍执行。响应只有 Content-Security-Policy-Report-Only。怎样解释？
+
+- **A**　只要产生报告，资源一定已经被禁止
+- **B**　报告证明脚本内容没有错误
+- **C**　当前策略用来观察，不执行拦截
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 报告模式可帮助发现哪些资源会不符合策略。要实际执行限制，应在测试后配置生效的策略。
+
+**如果你选了 A**　看到报告说明触发了策略判断，是否真的阻止还要看使用哪种响应头。
+
+**如果你选了 B**　资源加载策略和脚本里面的业务计算是不同问题。
+
+</details>
+
 ---
 
 **继续动手**　[同时排查页面策略、跨源读取和离线缓存](../practice/03-offline/README.md)　·　[独立完成一道变式](../practice/03-offline/README.md#try-f0709)

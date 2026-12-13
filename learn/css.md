@@ -4,6 +4,8 @@
 
 **第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[保存、修改和重新打开第一个网页](basics/files.md)　·　[标签、样式、DOM 和点击事件](basics/page.md)
 
+[对应的网页动手题与原始文件](first/README.md#trial-w0104)
+
 **需要时回看**　[HTML](html.md)
 
 同一份书目，手机上一列、电脑上两列。希望在书被选中时改变底色。HTML 可以一直保持原来的顺序，外观和排列交给 CSS。CSS 是描述样式的语言。浏览器找出哪些规则适用于一个元素，再据此计算尺寸和位置，最后绘制。
@@ -115,6 +117,25 @@
 </details>
 
 [CSS 盒模型](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model)　·　[Grid 基础](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts)
+
+## 换个情况，自己判断
+
+普通块的 width 是 100px，左右 padding 各 10px，左右 border 各 1px。box-sizing 仍为 content-box，不算外边距，边框外沿之间宽多少？
+
+- **A**　112px
+- **B**　122px
+- **C**　100px
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 100 只量内容。加左右两个 10，再加两条 1 像素的边框，总宽 122。
+
+**如果你选了 A**　上下两边不影响宽度，左右两边都要计入。只加一侧的内边距少了 10。
+
+**如果你选了 C**　把给定宽度当成整个边框盒，读成了常见的 border-box 情况。
+
+</details>
 
 ---
 

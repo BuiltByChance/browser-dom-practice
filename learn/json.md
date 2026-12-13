@@ -64,6 +64,25 @@ console.log(JSON.stringify(data));
 
 [JSON 数据交换标准](https://www.rfc-editor.org/rfc/rfc8259.html)　·　[JavaScript 解析 JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 
+## 换个情况，自己判断
+
+收到 JSON 文本 {"stock":0,"note":null}，用 JavaScript 解析。想区分“没传 note”和“明确传空”，应检查什么？
+
+- **A**　Object.hasOwn(data, "note")
+- **B**　if (data.note) { ... } 是否进入分支
+- **C**　Object.hasOwn(data, "stock")
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 这里属性存在，只是值为 null。按名字检查成员是否存在才能区分缺失与明确给空。
+
+**如果你选了 B**　null 和缺失后读到的 undefined 在这种真值判断下都不成立。
+
+**如果你选了 C**　库存是另一个字段，不能告诉你 note 有没有发来。
+
+</details>
+
 ---
 
 **继续动手**　[让搜索页处理慢请求、空结果和历史记录](../practice/02-requests/README.md)　·　[独立完成一道变式](../practice/02-requests/README.md#try-w0206)

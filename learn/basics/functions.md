@@ -1,6 +1,6 @@
 # 函数、参数、返回值和回调，沿着一张票追一次
 
-[← 上一篇](thinking.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](js-data.md)
+[← 上一篇](thinking.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](js-data.md)　·　[动手改一处](../first/README.md#trial-functions)
 
 [先猜结果，再一步步核对](../walk.md#walk-callback)
 
@@ -86,4 +86,4 @@ console.log(result);
 
 ---
 
-[先猜结果，再一步步核对](../walk.md#walk-callback)　·　[← 上一篇](thinking.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](js-data.md)
+[先猜结果，再一步步核对](../walk.md#walk-callback)　·　[← 上一篇](thinking.md)　·　[基础目录](README.md)　·　[查术语与代码符号](symbols.md)　·　[下一篇 →](js-data.md)　·　[动手改一处](../first/README.md#trial-functions)

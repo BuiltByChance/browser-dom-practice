@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8">
+<script>
+function fee(price, count) {
+  const amount = price * count;
+  if (amount >= 50) {
+    console.log(amount - 5);
+  }
+  return amount;
+}
+const adult = fee(30, 2);
+const child = fee(15, 2);
+console.log(adult, child);
+</script>
